@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="title desc">
+  <title id="title">Stylized portrait of Kazim</title>
+  <desc id="desc">A modern geometric portrait illustration with dark hair and a green shirt.</desc>
+  <rect width="560" height="560" fill="#F4F1E8"/>
+  <circle cx="280" cy="260" r="205" fill="#E3E0D2"/>
+  <path d="M95 560c18-118 86-178 185-178s167 60 185 178H95z" fill="#203D31"/>
+  <path d="M206 385c11 54 24 86 74 86s63-32 74-86H206z" fill="#C99167"/>
+  <ellipse cx="280" cy="239" rx="112" ry="137" fill="#DDA97D"/>
+  <path d="M170 229c-2-100 42-154 115-154 91 0 126 65 111 161-20-50-50-76-79-92-35 54-82 73-147 85z" fill="#252923"/>
+  <path d="M181 198c-5 12-8 27-8 44 0 31 12 57 32 75-17-7-35-24-44-48-10-27-8-51 20-71z" fill="#252923"/>
+  <path d="M170 229c13 6 23 14 31 25M361 203c19 12 30 26 36 43" fill="none" stroke="#252923" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="238" cy="246" rx="8" ry="10" fill="#252923"/>
+  <ellipse cx="324" cy="246" rx="8" ry="10" fill="#252923"/>
+  <path d="M258 309c15 10 31 10 45 0" fill="none" stroke="#8B593F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M280 251c-3 18-5 36 8 42" fill="none" stroke="#C27E58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M224 218c13-8 27-9 41-3M317 215c14-5 28-3 39 5" fill="none" stroke="#252923" stroke-width="7" stroke-linecap="round"/>
+  <path d="M167 560c10-76 56-129 113-129 57 0 103 53 113 129H167z" fill="#203D31"/>
+  <path d="M245 430l35 45 35-45" fill="#F4F1E8"/>
+  <circle cx="466" cy="92" r="28" fill="#D6F56A"/>
+  <path d="M466 65v54M439 92h54" stroke="#203D31" stroke-width="5"/>
+</svg>
